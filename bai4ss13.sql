@@ -214,7 +214,7 @@ insert into Appointments(appointment_id, patient_id, doctor_id, appointment_date
 values (108, 2, 101, '2026-06-10 09:00:00', 'Pending');
 
 insert into Appointments(appointment_id, patient_id, doctor_id, appointment_date, status)
-values (109, 2, 101, '2026-05-02 10:00:00', 'Pending');
+values (109, 2, 101, '2026-05-02 10:00:00', 'Cancel');
 
 update Appointments
 set status = 'Completed'
